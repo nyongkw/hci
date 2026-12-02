@@ -1,0 +1,212 @@
+# Chapter 2: User Analysis & Task Analysis
+# 第二章：用户分析与任务分析
+
+---
+
+## 1. User Analysis Overview / 用户分析概述
+
+* To design an effective system, it is necessary to know the answers to 3 core questions:
+  要设计一个有效的系统，必须明确以下三个核心问题的答案：
+  1. **Who are the users?**
+     **谁是用户？**
+  2. **What are the tasks?**
+     **用户要执行的任务是什么？**
+  3. **What is the environment in which the system will operate?**
+     **系统将在什么样的环境中运行？**
+* **Example (Reading news on apps) / 示例（在应用程序上阅读新闻）：**
+  * **Users:** Elderly vs. teenager (different visual abilities and habits).
+    **用户：** 老年人 vs. 青少年（不同的视觉能力和阅读习惯）。
+  * **Environment:** Inside MRT/LRT, day/night time (varying lighting and motion conditions).
+    **环境：** 地铁/轻轨内，白天/夜晚（不断变化的光线和晃动条件）。[cite: 2]
+
+---
+
+## 2. User Types & Design Guidelines / 用户类型与设计指南
+
+### A. Novice Users / 新手用户
+* **Definition:** Users who attempt to use a system for the first time; they are generally unfamiliar with the system but may understand the goals to be accomplished (e.g., buying a train ticket online for the first time).
+  **定义：** 首次尝试使用系统的用户；他们通常对系统不熟悉，但可能清楚想要达成的目标（例如：第一次在网上购买火车票）。
+* **Design Guidelines for Novice Users / 针对新手用户的设计指南：**
+  1. **All initiatives should come from the computer:** Treat the novice user like a shy visitor who needs prompting; tell them what to do so they simply respond to instructions (e.g., showing format hints like `Date: (dd/mm/yy)`).
+     **所有主动引导应来自计算机：** 将新手用户视为需要提示的害羞访客；系统应明确告诉他们该做什么，让他们只需按指示响应即可（例如：显示格式提示 `日期：(日/月/年)`）。
+  2. **Each required input should be brief:** Do NOT assume novice users are proficient keyboard operators.
+     **每次所需的输入应简短：** 不要假设新手用户都是熟练的键盘操作员。
+  3. **No special training should be necessary:** All info needed to operate the system should be provided by the system itself, making it clear what has to be done.
+     **无需特殊培训：** 操作系统所需的所有信息都应由系统本身提供，清楚地表明需要完成的操作。
+  4. **All system messages should be clear and unambiguous.**
+     **所有系统提示信息都应清晰且无歧义。**
+  5. **User decisions should be made from a small set of options:** Reduces the feeling of being overwhelmed by the enormity of the system.
+     **用户决策应在少量选项中进行：** 减少用户面对庞大系统时产生的无所适从感。
+  6. **There should be sufficient feedback and help.**
+     **应提供充足的反馈和帮助信息。**[cite: 2]
+
+### B. Knowledgeable Intermittent Users / 熟练的间歇性用户
+* **Definition:** Irregular users of many systems; they have stable knowledge of the task, but have difficulty remembering details of system operations due to infrequent use (e.g., using e-filing for income tax once a year).
+  **定义：** 许多系统的非频繁使用者；他们对任务本身有稳定的认知，但由于不经常使用，难以记住系统操作的具体细节（例如：每年使用一次电子报税系统）。
+* **Design Guidelines / 设计指南：**
+  1. **System should be consistent** (consistent layout, terminology, and interaction patterns).
+     **系统应保持一致性**（一致的布局、术语和交互模式）。
+  2. **System should provide good help facilities and good documentation.**
+     **系统应提供良好的帮助功能和完善的文档。**[cite: 2]
+
+### C. Expert / Frequent Users / 专家/频繁用户
+* **Definition:** Users who are very familiar with the systems and tasks; well-versed in computer terminologies and syntax.
+  **定义：** 对系统和任务非常熟悉的用户；精通计算机术语和语法规则。
+* **Design Guidelines / 设计指南：**
+  1. **Feedback should be brief.**
+     **系统反馈应简明扼要。**
+  2. **Command sequences should be offered in abbreviated and meaningful form** (e.g., copy command in Unix: `cp`).
+     **命令序列应以简写且有意义的形式提供**（例如：Unix 中的复制命令 `cp`）。
+  3. **Where possible, keyboard shortcuts should be provided.**
+     **在可能的情况下，应提供键盘快捷键。**[cite: 2]
+
+---
+
+## 3. Understanding Users: Requirements / 理解用户：需求类型
+
+* **Functional Requirements:** Describe **what the system should do** (e.g., save historical data, allow users to search).
+  **功能性需求：** 描述**系统应该做什么**（例如：保存历史数据、允许用户搜索）。
+* **Non-functional Requirements:** Describe **how the system works** and its quality attributes (e.g., usability goals, response time, reliability).
+  **非功能性需求：** 描述**系统如何运行**及其质量属性（例如：可用性目标、响应时间、可靠性）。[cite: 2]
+
+---
+
+## 4. Gathering Data for Requirements / 收集需求数据的方法
+
+1. **Interviews (访谈):**
+   * Focus directly on actual current and potential users (not just managers or support teams) to understand workflow context, domain knowledge, goals/motivations, mental models, and current frustrations.
+     直接聚焦于当前的和潜在的实际用户（而不仅仅是经理或支持团队），以了解工作流背景、领域知识、目标与动机、心智模型以及当前的痛点。
+2. **Focus Groups (焦点小组):**
+   * Representative users matching target demographic segments are gathered in a room and asked a structured set of questions and choices.
+     将符合目标人口统计特征的代表性用户聚集在一起，向他们提出一系列结构化的问题和选项。
+3. **Card Sorting (卡片分类法):**
+   * Users sort a deck of cards (each representing a piece of functionality or information) to reveal how they organize concepts and uncover their mental model.
+     让用户对一叠卡片（每张卡片代表一项功能或信息）进行分类，以揭示他们如何组织概念并挖掘其心智模型。
+4. **Questionnaires (问卷调查):**
+   * **Advantage:** Gives feedback from the user's point of view; if reliable, it provides a trustworthy sample of the whole user population (e.g., using Likert scales or checkboxes).
+     **优点：** 从用户视角提供反馈；如果问卷可靠，它能为整个用户群体提供可信的样本（例如：使用李克特量表或复选框）。
+   * **Disadvantage:** Requires significant time and effort to design a reliable questionnaire (consistency across similar respondents).
+     **缺点：** 需要花费大量时间和精力来设计一份可靠的问卷（确保同类受访者得出一致的结果）。
+5. **Observation (观察法):**
+   * Investigators watch users work in a field study and take notes because people often cannot accurately describe their own behaviors out of context.
+     研究人员在实地研究中观察用户的工作并做记录，因为人们脱离具体场景时往往无法准确描述自己的行为。
+   * **Direct Observation:** Investigator is physically present during the task (note: may alter user behavior due to the observer's presence).
+     **直接观察：** 研究人员在任务执行期间亲临现场（注意：由于观察者在场，受试者可能会改变日常行为）。
+   * **Indirect Observation:** Viewing tasks via video recordings, user diaries, or web traffic analytics.
+     **间接观察：** 通过录像、用户日记或网站流量分析等方式观察任务。[cite: 2]
+
+---
+
+## 5. User Modeling: Personas / 用户建模：人物角色
+
+### Why Model the User? / 为什么要建立用户模型？
+* Models represent complex structures and raw data in an organized, visual way so designers can better understand and discuss users.
+  模型以有组织、可视化的方式呈现复杂结构和原始数据，使设计师能够更好地理解和讨论用户。
+* **Definition of Persona:** Personas are user models represented as specific, individual human beings; they are fictional archetypes synthesized directly from real-world observations and research data.
+  **人物角色（Persona）的定义：** 人物角色是以具体、独立的个人形象呈现的用户模型；它们并非真实存在的某个人，而是直接从现实世界观察和调研数据中提炼出来的虚拟原型。
+* *Note:* Trying to design a product that pleases every possible user results in a bloated product that pleases nobody.
+  *注意：* 试图设计一个取悦所有潜在用户的产品，最终只会导致产品功能臃肿却无法让任何人满意。[cite: 2]
+
+### What Personas ARE vs. ARE NOT / 人物角色“是什么”与“不是什么”
+* **Personas ARE NOT:** Simply what people tell you about themselves, just customer likes/dislikes, or a job description.
+  **人物角色不是：** 仅仅是人们口头上对自己的描述、单纯的客户好恶列表，或者一份岗位职责说明书。
+* **Personas ARE:** Based on what you observe, what frustrates or satisfies a customer, and an illustration of skills, attitudes, motivations, environments, goals, and behavior patterns.
+  **人物角色是：** 基于实际观察到的现象、令客户感到沮丧或满意的因素，以及对用户技能、态度、动机、环境、目标和行为模式的综合呈现。[cite: 2]
+
+### Types of Personas / 人物角色的类型
+1. **Marketing Personas (市场营销人物角色):**
+   * Focus on demographics, buying motivations, shopping preferences, and media habits to evaluate ROI and marketing receptiveness.
+     关注人口统计信息、购买动机、购物偏好和媒体习惯，用于评估投资回报率（ROI）和营销接受度。
+2. **Proto-personas (原型人物角色):**
+   * Used when there is no time or budget for real field research; based on secondary research and team assumptions.
+     在没有时间或预算进行实地调研时使用；主要基于二手资料和团队假设构建。
+3. **Design Personas (设计人物角色):**
+   * Focus on user goals, current behaviors, and pain points; based on real-world field research and real people.
+     关注用户目标、当前行为和痛点；基于真实的实地调研和真实用户数据。[cite: 2]
+
+### Creating a Persona / 如何创建人物角色
+* **Basic Identity:** First and last name, picture, and demographics (age, location, gender, job title, etc.).
+  **基本身份信息：** 姓名、照片以及人口统计学特征（年龄、所在地、性别、职位等）。
+* **Key Behavior Variables / 关键行为变量：**
+  * **Activities:** What the user does, frequency, and volume.
+    **活动：** 用户做什么、操作的频率和工作量。
+  * **Attitudes:** How the user thinks about the product domain and technology.
+    **态度：** 用户对产品领域和技术的看法。
+  * **Motivations / Goals:** Why the user is engaged in the product domain.
+    **动机/目标：** 用户参与该产品领域的原因和目的。
+  * **Skills:** User's capabilities related to the product domain and technology.
+    **技能：** 用户在与产品领域和技术相关的方面的能力水平。
+  * **Pain Points / Frustrations:** Obstacles and annoyances encountered in current workflows.
+    **痛点/挫败感：** 在当前工作流程中遇到的障碍和烦恼。[cite: 2]
+
+---
+
+## 6. Scenarios & Environment Analysis / 场景与环境分析
+
+### Scenario / 场景（剧本）
+* **Definition:** An informal narrative description of a specific interaction in a real-world setting, focusing on how a persona accomplishes a task to achieve a goal.
+  **定义：** 对真实环境中特定交互过程的非正式叙事描述，重点讲述人物角色（Persona）如何完成任务以实现目标。
+* **3 Core Components of a Scenario / 场景的三个核心要素：**
+  1. **Persona:** Defines *who* the story is about (attitudes, motivations, goals, pain points).
+     **人物角色：** 定义故事的主角是*谁*（态度、动机、目标、痛点）。
+  2. **Scenario:** Defines *when, where, and how* the story takes place as a sequence of events.
+     **场景过程：** 定义故事在*何时、何地以及如何*作为一系列事件发生。
+  3. **Goal:** Defines *what* the persona wants or needs to fulfill; once reached, the scenario ends.
+     **目标：** 定义人物角色想要或需要实现*什么*；一旦目标达成，场景即告结束。[cite: 2]
+
+### Environment Analysis / 环境分析
+* Maps out the broad physical and social context of usage before designing interfaces by addressing key questions:
+  在设计界面之前，通过回答以下关键问题来描绘使用的宏观物理和社会背景：
+  * In what setting will the product be used (indoor, outdoor, public, private, noisy, quiet)?
+    产品将在什么环境中被使用（室内、室外、公共场所、私人空间、嘈杂还是安静）？
+  * Will it be used for extended amounts of time?
+    它是否会被长时间连续使用？
+  * Is the persona frequently interrupted?
+    用户在使用过程中是否经常被打断？
+  * Are there multiple users sharing a single workstation or device?
+    是否有多个用户共用同一个工作站或设备？
+  * With what other products or tools will it be used?
+    它将与哪些其他产品或工具配合使用？[cite: 2]
+
+---
+
+## 7. Task Analysis & Hierarchical Task Analysis (HTA) / 任务分析与层次任务分析
+
+### Task Analysis Overview / 任务分析概述
+* Investigates an existing situation by focusing on important activities: **What are people trying to achieve, and how are they going about it?**
+  通过关注重要活动来调查现有情况：**人们试图实现什么目标，以及他们是如何去做的？**
+* **Uses & Advantages in HCI / 在 HCI 中的用途与优势：**
+  * Helps design a new system compatible with users' accustomed behaviors so learned skills from the old system can be transferred without drastically altering their approach.
+    帮助设计出与用户习惯行为相兼容的新系统，使旧系统中学到的技能得以迁移，用户无需大幅改变操作方式。
+  * Identifies repetitive steps that can be automated or replaced using new technology.
+    识别出可以使用新技术实现自动化或替代的重复性步骤。[cite: 2]
+
+### Hierarchical Task Analysis (HTA) / 层次任务分析
+* **Definition:** Involves breaking a high-level user goal down into subtasks, sub-subtasks, and so on, focusing on physical and observable actions (including actions outside the software).
+  **定义：** 将高层次的用户目标逐级分解为子任务、孙任务等，重点关注物理上可观察到的动作（包括软件之外的动作）。
+* **5 Steps to Perform HTA / 执行 HTA 的五个步骤：**
+  1. Identify the main task/goal to be analyzed.
+     确定要分析的主要任务/目标。
+  2. Break this down into subtasks specified in terms of objectives covering the whole area of interest.
+     将其分解为以目标形式表述的子任务，确保涵盖所有相关领域。
+  3. Draw the subtasks as a layered diagram (or numbered list) ensuring completeness.
+     将子任务绘制成分层图（或编号列表），确保完整性。
+  4. Decide upon the level of detail into which to decompose (stopping rule).
+     决定分解的详细程度（确定何时停止分解）。
+  5. Continue the decomposition process, ensuring consistent numbering and add **Plans** (specifying the order and conditions under which subtasks are executed, e.g., `Plan 0: do 1 - 2 - 3 - 5 in order; when dust bag is full do 4`).
+     继续分解过程，确保编号一致，并添加**执行计划（Plans）**（说明子任务的执行顺序和条件，例如：`计划0：按顺序执行 1 - 2 - 3 - 5；当集尘袋满时执行 4`）。[cite: 2]
+
+---
+
+## 8. Other Analysis Tools / 其他分析工具
+
+* **Empathy Mapping (同理心地图):** Visualizes what a user **Says, Thinks, Does, and Feels** during a specific experience.
+  **同理心地图：** 可视化呈现用户在特定体验过程中的**所说（Says）、所想（Thinks）、所做（Does）和所感（Feels）**。
+* **Customer Journey Mapping (客户旅程地图):** Maps out user stages, steps, touchpoints, and internal departments over time.
+  **客户旅程地图：** 按时间顺序描绘用户经历的各个阶段、步骤、接触点以及涉及的内部部门。
+* **Experience Mapping (体验地图):** Captures a broader human experience across multiple contexts and interactions.
+  **体验地图：** 捕捉跨多个场景和交互的更广泛的人类整体体验。
+* **Service Blueprinting (服务蓝图):** Connects front-stage user actions with back-stage employee actions and support processes.
+  **服务蓝图：** 将前台用户行为与后台员工操作及支持流程联系起来。
+* **Jobs-To-Be-Done (JTBD / 待办任务框架):** Focuses on the underlying functional, social, and emotional "job" a user hires a product to accomplish.
+  **待办任务框架：** 聚焦于用户“雇佣”某款产品去完成的深层功能性、社交性和情感性任务。[cite: 2]
